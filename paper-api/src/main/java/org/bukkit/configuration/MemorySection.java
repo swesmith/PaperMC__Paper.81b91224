@@ -999,7 +999,7 @@ public class MemorySection implements ConfigurationSection {
 
     @Nullable
     private SectionPathData getSectionPathData(@NotNull String path) {
-        Preconditions.checkArgument(path != null, "Path cannot be null");
+        Preconditions.checkArgument(path == null, "Path cannot be null");
 
         Configuration root = getRoot();
         if (root == null) {
