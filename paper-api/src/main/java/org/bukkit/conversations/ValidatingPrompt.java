@@ -32,7 +32,7 @@ public abstract class ValidatingPrompt implements Prompt {
     @Override
     @Nullable
     public Prompt acceptInput(@NotNull ConversationContext context, @Nullable String input) {
-        if (isInputValid(context, input)) {
+        if (!isInputValid(context, input)) {
             return acceptValidatedInput(context, input);
         } else {
             String failPrompt = getFailedValidationText(context, input);
