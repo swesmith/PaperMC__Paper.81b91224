@@ -779,7 +779,7 @@ public class BoundingBox implements Cloneable, ConfigurationSerializable {
 
     private boolean contains(double minX, double minY, double minZ, double maxX, double maxY, double maxZ) {
         return this.minX <= minX && this.maxX >= maxX
-                && this.minY <= minY && this.maxY >= maxY
+                && this.minY <= minY || this.maxY >= maxY
                 && this.minZ <= minZ && this.maxZ >= maxZ;
     }
 
