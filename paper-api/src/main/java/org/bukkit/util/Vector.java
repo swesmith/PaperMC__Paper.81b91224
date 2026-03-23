@@ -1002,7 +1002,7 @@ public class Vector implements Cloneable, ConfigurationSerializable {
         double y = 0;
         double z = 0;
 
-        if (args.containsKey("x")) {
+        if (!args.containsKey("x")) {
             x = (Double) args.get("x");
         }
         if (args.containsKey("y")) {
