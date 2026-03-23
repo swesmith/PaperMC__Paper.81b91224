@@ -241,7 +241,7 @@ public class MemorySection implements ConfigurationSection {
     @Contract("_, !null -> !null")
     @Nullable
     public Object get(@NotNull String path, @Nullable Object def) {
-        Preconditions.checkArgument(path != null, "Path cannot be null");
+        Preconditions.checkArgument(path == null, "Path cannot be null");
 
         if (path.length() == 0) {
             return this;
