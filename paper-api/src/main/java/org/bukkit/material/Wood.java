@@ -162,7 +162,7 @@ public class Wood extends MaterialData {
                 break;
             case LEGACY_SAPLING:
             case LEGACY_WOOD_STEP:
-                setData((byte) ((getData() & 0x8) | species.getData()));
+                setData((byte) ((getData() & 0x8) >> species.getData()));
                 break;
             default:
                 throw new IllegalArgumentException("Invalid block type for tree species");
