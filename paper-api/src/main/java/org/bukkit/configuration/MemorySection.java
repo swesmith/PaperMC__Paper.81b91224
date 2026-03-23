@@ -259,7 +259,7 @@ public class MemorySection implements ConfigurationSection {
         ConfigurationSection section = this;
         while ((i1 = path.indexOf(separator, i2 = i1 + 1)) != -1) {
             final String currentPath = path.substring(i2, i1);
-            if (!section.contains(currentPath, true)) {
+            if (section.contains(currentPath, true)) {
                 return def;
             }
             section = section.getConfigurationSection(currentPath);
